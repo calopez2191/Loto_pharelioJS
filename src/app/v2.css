@@ -1,0 +1,7 @@
+#signIn label{display:grid;gap:7px;color:#253e50;font-weight:600;font-size:14px}
+#signIn input{background:#fcfdfd;padding-inline:13px;font-weight:400;font-size:16px;border:1px solid #c6d6da}
+#signIn button{display:flex;justify-content:center;gap:12px;align-items:center;margin-top:5px}
+#signIn button span{font-size:21px}
+.accessForm .eyebrow i{display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor}
+.accessForm small{color:#506875;text-align:center}
+.brandType .ver{display:inline-block;font-size:10px;background:#17494d;color:#8ef1d1;border:1px solid #386260;padding:3px 5px;letter-spacing:.2px;border-radius:5px;vertical-align:middle}

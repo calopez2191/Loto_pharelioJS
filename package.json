@@ -1,0 +1,37 @@
+{
+  "name": "loto-pharelio-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <27"
+  },
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 4174",
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1 -p 4174",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "db:local": "node tools/local.mjs",
+    "db:migrate": "node tools/migrate.mjs",
+    "db:copy": "node tools/copy.mjs",
+    "local": "node tools/start.mjs",
+    "db:backup": "node tools/backup.mjs",
+    "test:reference": "node --test --test-reporter=spec tests/reference.mjs",
+    "test:integration": "node tools/integration.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "pg": "8.23.1",
+    "@supabase/supabase-js": "^2.57.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.3"
+  }
+}

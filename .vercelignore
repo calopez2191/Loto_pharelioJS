@@ -1,0 +1,12 @@
+.env*
+**/datos/**
+**/backups/**
+*.sqlite*
+*.dump
+*.zip
+tmp/
+tests/
+tools/
+docs/
+supabase/
+*.cmd
